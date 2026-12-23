@@ -1,0 +1,11 @@
+# Michael Steichen
+
+> Personal site of Michael Steichen (mikesteich), a full-stack software engineer turned agent engineer and engineering manager in Tulsa, Oklahoma.
+
+He builds LLM agents and leads the teams that build them at Focused. His interests include evals, observability, and agent frameworks like LangChain and LangGraph.
+
+## Links
+
+- [Home](https://michaelsteichen.com/): Bio and contact links
+- [GitHub](https://github.com/mjsteichen)
+- [LinkedIn](https://www.linkedin.com/in/michaelsteichen/)

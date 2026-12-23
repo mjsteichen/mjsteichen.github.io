@@ -7,11 +7,13 @@ import { getImage } from 'astro:assets';
 interface Props {
   title?: string;
   description?: string;
+  noindex?: boolean;
 }
 
 const {
   title = 'Michael Steichen',
   description = 'Agent engineer and engineering manager in Tulsa, Oklahoma.',
+  noindex = false,
 } = Astro.props;
 
 const ogImage = await getImage({ src: headshot, width: 600, format: 'jpeg' });
@@ -27,8 +29,9 @@ const GA_ID = 'G-YGDQD5M1Y0';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
