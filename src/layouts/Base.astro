@@ -1,5 +1,6 @@
 ---
 import '@picocss/pico/css/pico.classless.blue.min.css';
+import '@fontsource-variable/newsreader/opsz.css';
 import headshot from '../assets/headshot.jpeg';
 import { getImage } from 'astro:assets';
 
@@ -10,7 +11,7 @@ interface Props {
 
 const {
   title = 'Michael Steichen',
-  description = 'Agent engineer in Houston, Texas.',
+  description = 'Agent engineer and engineering manager in Tulsa, Oklahoma.',
 } = Astro.props;
 
 const ogImage = await getImage({ src: headshot, width: 600, format: 'jpeg' });
@@ -63,6 +64,16 @@ const GA_ID = 'G-YGDQD5M1Y0';
 </html>
 
 <style is:global>
+  :root {
+    --pico-font-family: 'Newsreader Variable', Georgia, serif;
+  }
+  html {
+    font-size: 115%;
+  }
+  h1 {
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
   body > main {
     max-width: 36rem;
     margin-inline: auto;
