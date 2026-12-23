@@ -8,4 +8,4 @@ npm run dev      # http://localhost:4321
 npm run build    # outputs to dist/
 ```
 
-Pushing to `source` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+Pushing to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
