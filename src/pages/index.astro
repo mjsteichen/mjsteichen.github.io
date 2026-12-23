@@ -1,0 +1,38 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import headshot from '../assets/headshot.jpeg';
+---
+
+<Base>
+  <Image src={headshot} alt="Michael Steichen" width={160} height={160} class="headshot" loading="eager" />
+  <h1>Michael Steichen</h1>
+  <p>
+    I'm an agent engineer in Houston, Texas. I build LLM-powered agents that
+    hold up in production, which mostly means taking evals as seriously as
+    the code.
+  </p>
+  <p>
+    Right now I'm at Focused, helping teams ship agentic systems with
+    eval-driven development, LangChain, and LangGraph.
+  </p>
+  <p class="links">
+    <a href="https://github.com/mjsteichen">GitHub</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://www.linkedin.com/in/michaelsteichen/">LinkedIn</a>
+  </p>
+</Base>
+
+<style>
+  .headshot {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 1.5rem;
+  }
+  .links span {
+    margin: 0 0.5rem;
+    color: var(--pico-muted-color);
+  }
+</style>
